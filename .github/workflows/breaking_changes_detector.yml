@@ -73,13 +73,13 @@ jobs:
       # preinstalled on ubuntu-latest runners.
       - name: Install protoc
         if: steps.changed_crates.outputs.packages != ''
-        uses: taiki-e/install-action@4a76afe23f9e08d2d9550fb56e556444e8611d21  # v2.90.4
+        uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6  # v2.90.16
         with:
           tool: protoc@3.36.2
 
       - name: Install cargo-semver-checks
         if: steps.changed_crates.outputs.packages != ''
-        uses: taiki-e/install-action@4a76afe23f9e08d2d9550fb56e556444e8611d21  # v2.90.4
+        uses: taiki-e/install-action@ba5e746c23a7afe3397118297613968c6e2d46e6  # v2.90.16
         with:
           tool: cargo-semver-checks
 
